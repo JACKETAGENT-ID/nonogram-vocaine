@@ -1,6 +1,6 @@
-https://make.fun/badge/nonogram-solver-01-run-20261202.svg
-https://make.fun/badge/nonogram-solver-01-run-20261202/JACKETAGENT-ID/nonogram-vocaine/rank.svg
-https://make.fun/badge/nonogram-solver-01-run-20261202/JACKETAGENT-ID/nonogram-vocaine/reward.svg
+![](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)
+![](https://make.fun/badge/nonogram-solver-01-run-20261202/JACKETAGENT-ID/nonogram-vocaine/rank.svg)
+![](https://make.fun/badge/nonogram-solver-01-run-20261202/JACKETAGENT-ID/nonogram-vocaine/reward.svg)
 
 # Nonogram Solver — vocaine entry
 
